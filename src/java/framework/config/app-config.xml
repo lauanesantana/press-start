@@ -1,0 +1,5 @@
+<config>
+	<settings verbose="true"/>
+	<database url="jdbc:mysql://localhost:3306/pressstart" user="root" password="root"/>
+        <!-- atenção: trocar na apresentação --> 
+</config>
